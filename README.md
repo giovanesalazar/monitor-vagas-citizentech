@@ -13,6 +13,8 @@
 | 🔗 **Simulação no Wokwi** | https://wokwi.com/projects/480416384607364097 |
 | 🎥 **Vídeo de demonstração** | https://youtu.be/aCBdSTAOKrE |
 
+<img width="877" height="517" alt="circuito" src="https://github.com/user-attachments/assets/7817db24-bc1a-479d-853e-feb12f8873df" />
+
 ---
 
 ## 🚗 O problema
